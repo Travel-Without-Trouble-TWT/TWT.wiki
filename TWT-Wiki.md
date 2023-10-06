@@ -17,7 +17,7 @@
 
 3. 회의록
 
-> ##### [🧩 1주차 - 주제 및 기술 스택 선정](https://github.com/Travel-Without-Trouble-TWT/TWT.wiki.git)
+> ##### [🧩 1주차 - 주제 및 기술 스택 선정](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/Dev-proceedings-week-1)
 > ##### 🧩 2주차 - DB (여행지) 수집 & 프로젝트 배포 방법 채택
 > ##### 🧩 3주차 - 메인페이지 (Home) & 유저 알림
 > ##### 🧩 4주차 - API 이미지 삽입 & 기능 추가 논의
