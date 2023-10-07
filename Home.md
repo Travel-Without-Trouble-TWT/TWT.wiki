@@ -11,7 +11,7 @@
 2. 구현 기록
 
 > #### [🔐 로그인 및 회원가입](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-> #### 🌍 메인페이지
+> #### [🌍 메인페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-2.-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
 > #### 🏖️ 선택 여행지 페이지
 > #### 📝 마이페이지 ( 일정관리 & 좋아요 & 리뷰 )
 > #### 📆 상세페이지
