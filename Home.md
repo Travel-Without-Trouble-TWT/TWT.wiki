@@ -16,7 +16,7 @@
 > #### [📝 마이페이지 ( 일정관리 & 좋아요 & 리뷰 )](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-4.-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-(-%EC%9D%BC%EC%A0%95%EA%B4%80%EB%A6%AC-&-%EC%A2%8B%EC%95%84%EC%9A%94-&-%EB%A6%AC%EB%B7%B0-))
 > #### [📆 상세페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-5.-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
 > #### [⏰ 일정 상세 페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-6.-%EC%9D%BC%EC%A0%95-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)
-> #### [💻 AWS EC2 배포]()
+> #### [💻 AWS EC2 배포](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-7.--API-EC2-%EB%B0%B0%ED%8F%AC)
 
 3. 회의록
 
