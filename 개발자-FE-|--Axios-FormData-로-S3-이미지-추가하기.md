@@ -9,10 +9,9 @@ multipart/form-data로 post요청을 보내기 위해 FormData 객체를 사용�
 
 **🔥 formData 주의사항**
 
-
 함수를 이용해 데이터를 넣을시에 value는 문자열로만 입력 된다.
 
-만일 문자열 이외의 데이터 타이을 넣으면 무시되고 문자열로 자동 변환 된다.
+만일 문자열 이외의 데이터 타입을 넣으면 무시되고 문자열로 자동 변환 된다.
 
 ```tsx
 import React, { Component } from 'react';
