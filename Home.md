@@ -28,3 +28,7 @@
 > ##### [🧩 6주차 - 페이지네이션 & 기능 고도화](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/Dev-proceedings-week-6)
 > ##### [🧩 7주차 - API 기능 로직 변경 및 세부 정리 ⭐️⭐️⭐️](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/Dev-proceedings-week-7)
 > ##### [🧩 8주차 - 리팩토링 & 캡처 기능](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/Dev-proceedings-week-8)
+
+4. 트러블 슈팅
+
+> #### [회원가입 및 로그인]()
