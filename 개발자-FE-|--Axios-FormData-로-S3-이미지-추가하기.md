@@ -1,4 +1,4 @@
-<img src="https://github.com/Travel-Without-Trouble-TWT/TWT/assets/122004333/6a907d79-a58a-4147-bbaf-5c8a307f5ea3" width="1000" height="800">
+<img src="https://github.com/Travel-Without-Trouble-TWT/TWT/assets/122004333/6a907d79-a58a-4147-bbaf-5c8a307f5ea3" width="800" height="600">
 
 
 multipart/form-data로 post요청을 보내기 위해 FormData 객체를 사용해야 한다.
