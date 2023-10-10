@@ -10,7 +10,9 @@
 
 2. 구현 기록
 
-> #### [🔐 로그인 및 회원가입](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+> #### [🔐 회원가입](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+> #### [🔑 로그인]()
+> #### [🗝️ 소셜로그인 (구글)]()
 > #### [🌍 메인페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-2.-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
 > #### [🏖️ 선택 여행지 페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-3.-%EC%84%A0%ED%83%9D-%EC%97%AC%ED%96%89%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80)
 > #### [📝 마이페이지 ( 일정관리 & 좋아요 & 리뷰 )](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-4.-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-(-%EC%9D%BC%EC%A0%95%EA%B4%80%EB%A6%AC-&-%EC%A2%8B%EC%95%84%EC%9A%94-&-%EB%A6%AC%EB%B7%B0-))
