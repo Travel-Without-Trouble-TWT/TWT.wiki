@@ -32,4 +32,4 @@
 4. 트러블 슈팅
 
 > #### [회원가입 및 로그인]()
-> #### [AWS 서버 React + Spring 동시 실행]()
+> #### [AWS 서버 React + Spring 동시 실행](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%7C-React---Spring-%EB%8F%99%EC%8B%9C-%EC%8B%A4%ED%96%89)
