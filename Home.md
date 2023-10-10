@@ -32,4 +32,4 @@
 4. 트러블 슈팅
 
 > #### [회원가입 및 로그인](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%7C-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EB%B0%8F-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-> #### [AWS 서버 React + Spring 동시 실행](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%7C-React---Spring-%EB%8F%99%EC%8B%9C-%EC%8B%A4%ED%96%89)
+> #### [AWS 서버 React + Spring 동시 실행](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-7.--API-EC2-%EB%B0%B0%ED%8F%AC#%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
