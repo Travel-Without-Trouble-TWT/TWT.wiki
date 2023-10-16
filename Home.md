@@ -35,6 +35,6 @@
 > #### [메인페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-2.-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80#5-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 > #### [선택 여행지 페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-3.-%EC%84%A0%ED%83%9D-%EC%97%AC%ED%96%89%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80#3-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 > #### [마이페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-4.-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80#4-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
-> #### [명소 상세 페이지]()
+> #### [명소 상세 페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-5.-%EB%AA%85%EC%86%8C-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80#6-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 > #### [일정 상세 페이지](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-6.-%EC%9D%BC%EC%A0%95-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80#7-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 > #### [AWS 서버 React + Spring 동시 실행](https://github.com/Travel-Without-Trouble-TWT/TWT/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-7.--API-EC2-%EB%B0%B0%ED%8F%AC#%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
